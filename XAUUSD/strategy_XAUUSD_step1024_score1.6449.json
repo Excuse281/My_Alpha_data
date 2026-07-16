@@ -1,0 +1,20 @@
+{
+  "vocab_version": "v9217a2c0d91a",
+  "symbol": "XAUUSD",
+  "formula": [
+    50,
+    76,
+    105,
+    43,
+    77,
+    42,
+    105,
+    72
+  ],
+  "best_score": 1.6448756456375122,
+  "formula_decoded": "TRIX_SIGNAL → MAX3 → PRODUCT_5 → CMF_20 → TS_MEAN_5 → KYLE_LAMBDA → PRODUCT_5 → GATE",
+  "train_step": 0,
+  "timeframe": "H1",
+  "data_file": "/root/autodl-tmp/XAUUSD_H1.parquet",
+  "mode": "parquet_file"
+}

@@ -1,0 +1,20 @@
+{
+  "vocab_version": "v9217a2c0d91a",
+  "symbol": "NVDA",
+  "formula": [
+    50,
+    31,
+    97,
+    34,
+    70,
+    105,
+    120,
+    126
+  ],
+  "best_score": 1.0605731010437012,
+  "formula_decoded": "TRIX_SIGNAL → TREND_STRENGTH_50 → TS_MIN_20 → PPO → ABS → PRODUCT_5 → TS_ZSCORE_10 → IF_GT",
+  "train_step": 0,
+  "timeframe": "M5",
+  "data_file": "/root/autodl-tmp/NVDA_M5.parquet",
+  "mode": "parquet_file"
+}
